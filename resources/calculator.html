@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Affiliate Niche Profitability Calculator & Benchmark Matrix (2026) | SoloStack AI</title>
+  <meta name="description" content="Calculate your site's Revenue Per Visitor (RPV), project monthly earnings across SaaS, FinTech, and E-Learning, and run a 14-step niche validation audit.">
+  <link rel="canonical" href="[suspicious link removed]">
+  
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --primary: #2563eb;
+      --accent: #38bdf8;
+      --accent-purple: #818cf8;
+      --border: #334155;
+      --green: #22c55e;
+      --red: #ef4444;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+
+    header { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.25rem; font-weight: 700; color: var(--accent); text-decoration: none; }
+    .nav-link { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; }
+
+    .container { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+    .badge { display: inline-block; background: rgba(56, 189, 248, 0.1); color: var(--accent); font-size: 0.8rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 4px; margin-bottom: 0.5rem; }
+    
+    h1 { font-size: 2.2rem; line-height: 1.3; margin-bottom: 1rem; color: #fff; }
+    h2 { font-size: 1.5rem; margin: 2rem 0 1rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    p { margin-bottom: 1.25rem; color: #cbd5e1; }
+
+    /* Interactive Calculator Styling */
+    .calc-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; margin: 2rem 0; }
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem; }
+    .form-group { display: flex; flex-direction: column; }
+    .form-group label { font-size: 0.85rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.4rem; }
+    .form-group input, .form-group select { background: #0f172a; border: 1px solid var(--border); color: #fff; padding: 0.6rem 0.8rem; border-radius: 6px; font-size: 1rem; outline: none; }
+    .form-group input:focus { border-color: var(--accent); }
+
+    .result-display { background: rgba(56, 189, 248, 0.05); border: 1px solid rgba(56, 189, 248, 0.2); border-radius: 8px; padding: 1.25rem; text-align: center; margin-top: 1rem; }
+    .result-number { font-size: 2.2rem; font-weight: 800; color: var(--accent); margin-bottom: 0.2rem; }
+    .result-subtext { font-size: 0.9rem; color: var(--text-muted); }
+
+    /* Matrix Table Styling */
+    .table-wrapper { overflow-x: auto; margin: 1.5rem 0; border: 1px solid var(--border); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+    th { background: var(--card-bg); color: var(--accent); padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); }
+    td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); color: #cbd5e1; }
+    tr:nth-child(even) { background: rgba(30, 41, 59, 0.5); }
+
+    /* Interactive Checklist Styling */
+    .checklist-item { display: flex; align-items: flex-start; gap: 0.75rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin-bottom: 0.75rem; cursor: pointer; transition: border-color 0.2s; }
+    .checklist-item:hover { border-color: var(--accent); }
+    .checklist-item input[type="checkbox"] { margin-top: 0.3rem; width: 1.1rem; height: 1.1rem; accent-color: var(--primary); }
+    .checklist-text strong { color: #fff; }
+    .checklist-text p { margin: 0; font-size: 0.88rem; color: var(--text-muted); }
+
+    footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.85rem; margin-top: 3rem; }
+    footer a { color: var(--text-muted); margin: 0 0.5rem; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="/" class="logo">SoloStack AI</a>
+    <a href="/" class="nav-link">← Home</a>
+  </header>
+
+  <div class="container">
+    <span class="badge">INTERACTIVE TOOL</span>
+    <h1>Affiliate Niche Profitability Calculator</h1>
+    <p>Estimate your monthly revenue and Revenue Per Visitor (RPV) benchmarks across SaaS, FinTech, E-Learning, and general content niches.</p>
+
+    <!-- CALCULATOR WIDGET -->
+    <div class="calc-card">
+      <h3 style="color:#fff; margin-bottom: 1rem;">🧮 Interactive Revenue Estimator</h3>
+      <div class="calc-grid">
+        <div class="form-group">
+          <label for="monthlyTraffic">Monthly Visitors</label>
+          <input type="number" id="monthlyTraffic" value="25000" step="1000">
+        </div>
+        <div class="form-group">
+          <label for="nicheSelect">Preset Niche Category</label>
+          <select id="nicheSelect" onchange="applyNichePreset()">
+            <option value="custom">Custom Preset</option>
+            <option value="saas" selected>SaaS & AI Tools ($0.12 RPV)</option>
+            <option value="finance">Personal Finance / FinTech ($0.15 RPV)</option>
+            <option value="elearning">E-Learning & Courses ($0.10 RPV)</option>
+            <option value="general">General Hobby / Info ($0.02 RPV)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="conversionRate">Conversion Rate (%)</label>
+          <input type="number" id="conversionRate" value="1.5" step="0.1">
+        </div>
+        <div class="form-group">
+          <label for="avgCommission">Avg Commission / Sale ($)</label>
+          <input type="number" id="avgCommission" value="80" step="5">
+        </div>
+      </div>
+
+      <div class="result-display">
+        <div class="result-number" id="monthlyRevenueDisplay">$3,000 / mo</div>
+        <div class="result-subtext" id="rpvDisplay">Estimated RPV: $0.12 per visitor</div>
+      </div>
+    </div>
+
+    <!-- DATA MATRIX TABLE -->
+    <h2>2026 Industry Benchmark Matrix</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Niche Sector</th>
+            <th>Avg. Monthly Revenue</th>
+            <th>Commission Model</th>
+            <th>Profit per Visitor (RPV)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>E-Learning & Digital Courses</strong></td>
+            <td>$15,551 / mo</td>
+            <td>15% – 45% Per Sale / 30% Recurring</td>
+            <td>$0.08 – $0.15</td>
+          </tr>
+          <tr>
+            <td><strong>Travel & Lifestyle</strong></td>
+            <td>$13,847 / mo</td>
+            <td>3% – 12% Bookings & Experiences</td>
+            <td>$0.02 – $0.06</td>
+          </tr>
+          <tr>
+            <td><strong>FinTech & Personal Finance</strong></td>
+            <td>$9,296 / mo</td>
+            <td>$50 – $300 CPA per Lead</td>
+            <td>$0.10 – $0.17</td>
+          </tr>
+          <tr>
+            <td><strong>SaaS & AI Software Tools</strong></td>
+            <td>$8,038 / mo</td>
+            <td>20% – 70% Monthly Recurring</td>
+            <td>$0.09 – $0.16</td>
+          </tr>
+          <tr>
+            <td><strong>General Info / Hobbies</strong></td>
+            <td>$2,000 – $4,000 / mo</td>
+            <td>1% – 5% E-Commerce Physical</td>
+            <td>$0.01 – $0.03</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 14-STEP CHECKLIST WIDGET -->
+    <h2>14-Step Niche Validation Audit</h2>
+    <p>Check off each step as you validate your target niche market before registering a domain:</p>
+
+    <div id="checklistContainer">
+      <label class="checklist-item">
+        <input type="checkbox">
+        <div class="checklist-text">
+          <strong>1. Competitor DR Analysis</strong>
+          <p>Confirm low Domain Rating (DR &lt; 25) sites rank on Page 1 for primary terms.</p>
+        </div>
+      </label>
+      <label class="checklist-item">
+        <input type="checkbox">
+        <div class="checklist-text">
+          <strong>2. Dofollow Link Audit</strong>
+          <p>Verify top-ranking pages have fewer than 10–15 quality dofollow root links.</p>
+        </div>
+      </label>
+      <label class="checklist-item">
+        <input type="checkbox">
+        <div class="checklist-text">
+          <strong>3. Transactional Keyword Intent</strong>
+          <p>Ensure queries include "best", "review", "vs", and "pricing" modifiers.</p>
+        </div>
+      </label>
+      <label class="checklist-item">
+        <input type="checkbox">
+        <div class="checklist-text">
+          <strong>4. 50-Article Content Capacity Test</strong>
+          <p>Outline 50 distinct high-intent article titles before committing to the niche.</p>
+        </div>
+      </label>
+      <label class="checklist-item">
+        <input type="checkbox">
+        <div class="checklist-text">
+          <strong>5. Email Newsletter Integration</strong>
+          <p>Plan owned email sequences to capture traffic and maximize 36x–40x ROI.</p>
+        </div>
+      </label>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 SoloStack AI (solostackio.online). All rights reserved.</p>
+    <p style="margin-top: 0.5rem;">
+      <a href="/about.html">About Us</a> | 
+      <a href="/affiliate-disclosure.html">Affiliate Disclosure</a> | 
+      <a href="/privacy-policy.html">Privacy Policy</a> | 
+      <a href="/terms-of-service.html">Terms of Service</a>
+    </p>
+  </footer>
+
+  <script>
+    function calculate() {
+      const traffic = parseFloat(document.getElementById('monthlyTraffic').value) || 0;
+      const convRate = (parseFloat(document.getElementById('conversionRate').value) || 0) / 100;
+      const commission = parseFloat(document.getElementById('avgCommission').value) || 0;
+
+      const monthlySales = traffic * convRate;
+      const totalRevenue = monthlySales * commission;
+      const rpv = traffic > 0 ? (totalRevenue / traffic) : 0;
+
+      document.getElementById('monthlyRevenueDisplay').textContent = '$' + Math.round(totalRevenue).toLocaleString() + ' / mo';
+      document.getElementById('rpvDisplay').textContent = 'Estimated RPV: $' + rpv.toFixed(2) + ' per visitor';
+    }
+
+    function applyNichePreset() {
+      const preset = document.getElementById('nicheSelect').value;
+      if (preset === 'saas') {
+        document.getElementById('conversionRate').value = 1.5;
+        document.getElementById('avgCommission').value = 80;
+      } else if (preset === 'finance') {
+        document.getElementById('conversionRate').value = 1.0;
+        document.getElementById('avgCommission').value = 150;
+      } else if (preset === 'elearning') {
+        document.getElementById('conversionRate').value = 2.0;
+        document.getElementById('avgCommission').value = 50;
+      } else if (preset === 'general') {
+        document.getElementById('conversionRate').value = 2.5;
+        document.getElementById('avgCommission').value = 8;
+      }
+      calculate();
+    }
+
+    document.querySelectorAll('#monthlyTraffic, #conversionRate, #avgCommission').forEach(input => {
+      input.addEventListener('input', calculate);
+    });
+
+    calculate();
+  </script>
+
+</body>
+</html>
